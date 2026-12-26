@@ -14,6 +14,11 @@ An AI-assisted outreach application that qualifies leads, drafts personalized me
 - Delivery-state tracking, duplicate prevention, rate limits and failure recovery
 - [Architecture and local setup](https://github.com/AbdulRGadu/openreach#architecture) · [Tests](https://github.com/AbdulRGadu/openreach/tree/main/test)
 
+### [Agent Engineering Toolkit](https://github.com/AbdulRGadu/agent-engineering-toolkit)
+A new, AI-assisted synthetic reference implementation of a human-supervised engineering workflow: global and project-specific skills, structured log analysis, bounded repair proposals, separate verification and explicit human approval. The offline demo and read-only mock tool use fictional data, not production access.
+
+- [Skill patterns](https://github.com/AbdulRGadu/agent-engineering-toolkit/blob/main/SKILLS.md) · [Runnable example](https://github.com/AbdulRGadu/agent-engineering-toolkit#in-60-seconds)
+
 ## What I build
 
 | Area | Experience |
