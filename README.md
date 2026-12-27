@@ -4,6 +4,8 @@
 
 I started in C#/.NET backend engineering in financial services and expanded into full-stack development, cloud infrastructure and applied AI. I design and build systems end to end, from architecture and integrations to testing and deployment.
 
+[View my portfolio](https://abdul-gadu-portfolio.abdulgadu.workers.dev)
+
 ## Stack
 
 - **Backend:** C#/.NET, Python, Node.js/TypeScript, REST APIs, payments, OAuth, webhooks
