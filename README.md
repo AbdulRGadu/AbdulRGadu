@@ -20,10 +20,17 @@ I started in C#/.NET backend engineering in financial services and expanded into
 - [MCP Knowledge Retrieval Lab](https://github.com/AbdulRGadu/mcp-knowledge-retrieval-lab) — Attributed, AI-assisted fork adaptation for scoped knowledge retrieval.
 - [Payment Reliability Lab](https://github.com/AbdulRGadu/eshop-payment-reliability/tree/main/payment-reliability-draft) — Standalone, AI-assisted .NET webhook inbox and executable specs in an attributed eShop fork.
 
+## AI portfolio projects in development
+
+Starter implementations with synthetic data and deterministic validation; AI integration is planned.
+
+- [Financial Reconciliation & Exception Management](https://github.com/AbdulRGadu/ledger-reconcile-ai) — Match ledger and statement records, flag discrepancies and route exceptions for review.
+- [Defensive Incident Investigation](https://github.com/AbdulRGadu/incident-investigation-ai) — Correlate synthetic security events and build evidence-backed timelines for human review.
+- [Document Intelligence](https://github.com/AbdulRGadu/document-intelligence-ai) — Extract structured fields, validate invoice and purchase-order records, and route exceptions for review.
+
 ## Workflow
 
 Claude Code, Codex and OpenCode: reusable skills, project-specific constraints, automated checks, independent review and human approval.
-
 
 ## Certifications
 
@@ -31,6 +38,6 @@ Claude Code, Codex and OpenCode: reusable skills, project-specific constraints, 
 
 **Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)**  
 Microsoft · Earned September 2026  
-[Certification details](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/)
+[Verify credential](https://learn.microsoft.com/en-us/users/abdulrgadu-8842/credentials/7d80a7e0449722c8)
 
 <br clear="left" />
