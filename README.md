@@ -23,3 +23,14 @@ I started in C#/.NET backend engineering in financial services and expanded into
 ## Workflow
 
 Claude Code, Codex and OpenCode: reusable skills, project-specific constraints, automated checks, independent review and human approval.
+
+
+## Certifications
+
+<img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg" alt="Microsoft Certified Fundamentals badge" width="100" align="left" />
+
+**Microsoft Certified: Security, Compliance, and Identity Fundamentals (SC-900)**  
+Microsoft · Earned September 2026  
+[Certification details](https://learn.microsoft.com/en-us/credentials/certifications/security-compliance-and-identity-fundamentals/)
+
+<br clear="left" />
